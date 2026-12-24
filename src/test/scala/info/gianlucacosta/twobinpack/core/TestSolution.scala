@@ -2,7 +2,7 @@ package info.gianlucacosta.twobinpack.core
 
 import java.time.Duration
 
-import info.gianlucacosta.helios.Includes._
+import info.gianlucacosta.helios.time.DurationOps._
 import info.gianlucacosta.twobinpack.test.SimpleTestData
 import org.scalatest.{FlatSpec, Matchers}
 

@@ -2,9 +2,7 @@ package info.gianlucacosta.twobinpack.core
 
 import java.time.Duration
 import java.util.UUID
-
-import info.gianlucacosta.helios.Includes._
-
+import info.gianlucacosta.helios.time.DurationOps._
 
 object Solution {
   /**
