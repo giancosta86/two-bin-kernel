@@ -5,28 +5,34 @@
 
     <parent>
         <groupId>info.gianlucacosta.aurora</groupId>
-        <artifactId>scala-base</artifactId>
+        <artifactId>scala-base-giancosta86</artifactId>
         <version>10.0.0-SNAPSHOT</version>
     </parent>
 
     <groupId>info.gianlucacosta.twobinpack</groupId>
-    <artifactId>twobinkernel</artifactId>
+    <artifactId>two-bin-kernel</artifactId>
     <version>4.0.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
     <description>Scala library for two-dimensional packing</description>
 
-    <dependencies>
-        <dependency>
-            <groupId>com.thoughtworks.xstream</groupId>
-            <artifactId>xstream</artifactId>
-            <version>1.4.9</version>
-        </dependency>
+    <inceptionYear>2016</inceptionYear>
 
+    <properties>
+        <github.project>two-bin-kernel</github.project>
+    </properties>
+
+    <dependencies>
         <dependency>
             <groupId>info.gianlucacosta.helios</groupId>
             <artifactId>helios-fx</artifactId>
             <version>7.0.0-SNAPSHOT</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.thoughtworks.xstream</groupId>
+            <artifactId>xstream</artifactId>
+            <version>1.4.9</version>
         </dependency>
     </dependencies>
 </project>
